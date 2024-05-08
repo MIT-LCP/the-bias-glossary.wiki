@@ -9,11 +9,11 @@ This page provides guidance on how to contribute updates to the Bias Glossary by
 
 ## Pull Request Workflow
 
-<p align="center">
+<!-- <p align="center">
   <img src="images/PR.jpeg" width="90%" height="90%">
-</p>
+</p> -->
 <p align="center">
-  <img src="images/PR_workflow1.png" width="90%" height="90%">
+  <img src="images/PR_workflow1.png" width="80%" height="80%">
 </p>
 <!-- <a href="images/PR.jpeg">[[images/PR.jpeg]]</a> -->
 
