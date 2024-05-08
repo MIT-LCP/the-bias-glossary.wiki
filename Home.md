@@ -1,6 +1,6 @@
 <img src="images/logo-mit-white.svg" width="100" height="100">
 
-1. <a href="#what">What Is The Bias Glossay?</a>
+1. <a href="#what">What Is The Bias Glossary?</a>
 1. <a href="#purpose">What Is The Bias Glossary Ultimate Goal?</a>
 1. <a href="#problem">What Problem Does The Bias Glossary Solve?</a>
 1. <a href="#principles">What Design Principles Underlie The Bias Glossary</a>
@@ -9,7 +9,7 @@
 
 <a name="what" />
 
-## What Is The Bias Glossay? {#what}
+## What Is The Bias Glossary? {#what}
 
 The Bias Glossary is envisioned as an innovative, collaborative platform designed to systematically document and update biases associated with various healthcare datasets. Unlike existing frameworks that provide static snapshots of data characteristics, the Bias Glossary aims to establish a dynamic, community-driven repository where biases are continually identified, reported, and revised. This living document will serve as a comprehensive reference point for researchers, clinicians, and AI developers, allowing them to understand not only the general attributes of a dataset but also the specific biases it may harbor. By integrating contributions from a diverse community of stakeholders, the Bias Glossary will evolve with the expanding landscape of medical data and emerging insights into biases, ensuring that the information remains current and relevant.
 
