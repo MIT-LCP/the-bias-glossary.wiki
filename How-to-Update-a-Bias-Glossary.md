@@ -9,7 +9,10 @@ This page provides guidance on how to contribute updates to the Bias Glossary by
 
 ## Pull Request Workflow
 
-<a href="images/PR.jpeg">[[images/PR.jpeg]]</a>
+<p align="center">
+  <img src="images/PR.jpeg" width="90%" height="90%">
+</p>
+<!-- <a href="images/PR.jpeg">[[images/PR.jpeg]]</a> -->
 
 Contributing to the Bias Glossary involves a series of steps managed through GitHub's Pull Request workflow. This ensures that all contributions are reviewed for accuracy and relevance before they are merged. Here is an overview of the process:
 
