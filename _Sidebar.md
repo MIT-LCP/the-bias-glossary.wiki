@@ -15,7 +15,7 @@
 ***
 
 ### How to Update the MIMIC-IV Bias Glossary 👩‍💻
-* [Add a New Example of Bias to the MIMIC-IV Bias Glossary](https://github.com/MIT-LCP/the-bias-glossary/wiki/How-to-Update-a-Bias-Glossary)
+* [Add a New Example of Bias to the MIMIC-IV Bias Glossary](https://github.com/MIT-LCP/the-bias-glossary/wiki/Add-a-New-Example-of-Bias-to-the-MIMIC-IV-Bias-Glossary)
 
 ***
 

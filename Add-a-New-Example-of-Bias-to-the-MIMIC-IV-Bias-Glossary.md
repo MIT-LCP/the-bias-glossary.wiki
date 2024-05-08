@@ -1,3 +1,6 @@
+
+# How to Update The Bias Glossary
+
 This page provides guidance on how to contribute updates to the Bias Glossary by using a Pull Request (PR) workflow. This process ensures that changes are reviewed and approved in a structured manner, maintaining the quality and accuracy of the glossary.
 
 ## Contents

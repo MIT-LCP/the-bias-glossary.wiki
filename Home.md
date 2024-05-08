@@ -92,4 +92,4 @@ This category investigates the uneven data collection practices that may occur a
 
 The fourth category encompasses a broad range of biases that do not neatly fit into the other categories but are nonetheless crucial for understanding and using the dataset responsibly. These might include biases related to the geographic location of data collection, time-period specific healthcare practices, or administrative biases in how data are recorded and processed. This section will be populated with examples that highlight less obvious but impactful biases affecting data interpretation and application in AI systems.
 
-Learn more about [[How-to-Update-a-Bias-Glossary]].
+Learn more about [[Add-a-New-Example-of-Bias-to-the-MIMIC-IV-Bias-Glossary]].
