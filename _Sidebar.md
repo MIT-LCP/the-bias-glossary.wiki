@@ -1,26 +1,26 @@
 
 ### The Bias Glossary Project 🚀
-- [What Is The Bias Glossary?](https://github.com/Chrystinne/EvaluationSystem/wiki/#what)
-- [What Is The Bias Glossary Ultimate Goal?](https://github.com/Chrystinne/EvaluationSystem/wiki/#purpose)
-- [What Problem Does The Bias Glossary Solve?](https://github.com/Chrystinne/EvaluationSystem/wiki/#problem)
-- [What Design Principles Underlie The Bias Glossary](https://github.com/Chrystinne/EvaluationSystem/wiki/#principles)
-- [How Does The Bias Glossary Accomplish Its Goals?](https://github.com/Chrystinne/EvaluationSystem/wiki/#how)
-- [The Bias Glossary Initial Categories](https://github.com/Chrystinne/EvaluationSystem/wiki/#categories)
+- [What Is The Bias Glossary?](https://github.com/MIT-LCP/the-bias-glossary/wiki/#what)
+- [What Is The Bias Glossary Ultimate Goal?](https://github.com/MIT-LCP/the-bias-glossary/wiki/#purpose)
+- [What Problem Does The Bias Glossary Solve?](https://github.com/MIT-LCP/the-bias-glossary/wiki/#problem)
+- [What Design Principles Underlie The Bias Glossary](https://github.com/MIT-LCP/the-bias-glossary/wiki/#principles)
+- [How Does The Bias Glossary Accomplish Its Goals?](https://github.com/MIT-LCP/the-bias-glossary/wiki/#how)
+- [The Bias Glossary Initial Categories](https://github.com/MIT-LCP/the-bias-glossary/wiki/#categories)
 
 ***
 
 ### Bias Glossary for the MIMIC-IV Dataset 
-* [[MIMIC-IV Version 2.0] Bias Glossary](https://github.com/Chrystinne/EvaluationSystem/wiki/MIMIC-IV-2.0-Bias-Glossary)
+* [[MIMIC-IV Version 2.0] Bias Glossary](https://github.com/MIT-LCP/the-bias-glossary/wiki/MIMIC-IV-2.0-Bias-Glossary)
 
 ***
 
 ### How to Update the MIMIC-IV Bias Glossary 👩‍💻
-* [Add a New Example of Bias to the MIMIC-IV Bias Glossary](https://github.com/Chrystinne/EvaluationSystem/wiki/How-to-Update-a-Bias-Glossary)
+* [Add a New Example of Bias to the MIMIC-IV Bias Glossary](https://github.com/MIT-LCP/the-bias-glossary/wiki/How-to-Update-a-Bias-Glossary)
 
 ***
 
 ### References
-* [All Papers](https://github.com/Chrystinne/EvaluationSystem/wiki/References)
+* [All Papers](https://github.com/MIT-LCP/the-bias-glossary/wiki/References)
 
   <!-- - [Analysis of Discrepancies Between Pulse Oximetry and Arterial Oxygen Saturation Measurements by Race and Ethnicity and Association With Organ Dysfunction and Mortality](https://pubmed.ncbi.nlm.nih.gov/34730820/)
 

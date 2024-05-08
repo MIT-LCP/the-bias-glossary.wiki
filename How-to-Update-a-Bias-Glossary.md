@@ -21,9 +21,9 @@ Contributing to the Bias Glossary involves a series of steps managed through Git
 ### Step 1: Clone the Wiki Locally
 Open a terminal and run the following command:
 
-    $ git clone https://github.com/Chrystinne/EvaluationSystem.wiki.git
+    $ git clone https://github.com/MIT-LCP/the-bias-glossary.wiki.git
 
-This command will create a directory called `EvaluationSystem.wiki` containing all the files for the wiki.
+This command will create a directory called `the-bias-glossary.wiki` containing all the files for the wiki.
 
 
 ### Step 2: Create a Branch for Your Changes
