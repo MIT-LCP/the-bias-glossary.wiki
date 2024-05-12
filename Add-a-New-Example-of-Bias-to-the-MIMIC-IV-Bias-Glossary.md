@@ -7,6 +7,7 @@ This page provides guidance on how to contribute updates to the Bias Glossary by
 
 1. <a href="#Workflow">Pull Request Worflow</a>
 1. <a href="#PullRequest">Creating a New Pull Request</a>
+1. <a href="#NewIssue">Creating a New Issue</a>
 
 <a name='Workflow'/>
 
@@ -64,5 +65,32 @@ Select `input/pulse-oxymeter-bias` as the "compare" branch and ensure it's compa
 Fill in the details of the pull request, explaining the changes you made. Then, submit the pull request. This notifies project maintainers to review the changes.
 
 Once reviewed and merged, your changes will be incorporated into the main wiki repository.
+
+<a name='NewIssue'/>
+
+## Creating a "New issue"
+
+The Bias Glossary should be accessible to more than just those who can create pull requests directly on the GitHub platform. To facilitate contributions from researchers who wish to suggest new additions to the bias glossary, we've established an alternative workflow. Suggestions can be submitted as "Issues." Once an issue is posted, it can be "adopted" by someone in the community who will then work on creating a corresponding pull request. Here's how you can create a new Issue:
+
+
+### Step 1: Access the "New Issue" form
+
+Navigate to the "Issues" tab at the top of the Git Repository, and click on "New Issue" located at the upper right corner. This action will open a form.
+
+### Step 2: Add a Label
+
+In the right sidebar, add the label: "New Bias".
+
+### Step 2: Fill in the form
+
+- Add a title that includes a brief description of your suggested bias.
+- Add a detailed description that includes all relevant information for the new entry, following the structure outlined in the "[Bias Glossary Contribution Guide](https://github.com/MIT-LCP/the-bias-glossary/wiki/Bias-Glossary-Contribution-Guide)".
+- Please include any relevant images, coding notebooks, or references that support your suggestion.
+
+### Step 2: Submit the form
+
+Simply click the "Submit new issue" button. It's as simple as that!
+
+
 
  

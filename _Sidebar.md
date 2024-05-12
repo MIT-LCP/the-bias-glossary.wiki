@@ -11,6 +11,7 @@
 
 ### Bias Glossary for the MIMIC-IV Dataset 
 * [[MIMIC-IV Version 2.0] Bias Glossary](https://github.com/MIT-LCP/the-bias-glossary/wiki/MIMIC-IV-2.0-Bias-Glossary)
+* [Bias Glossary Contribution Guide](https://github.com/MIT-LCP/the-bias-glossary/wiki/Bias-Glossary-Contribution-Guide)
 
 ***
 
