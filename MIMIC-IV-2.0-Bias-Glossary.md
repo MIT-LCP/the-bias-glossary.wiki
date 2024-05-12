@@ -1,4 +1,4 @@
-# MIMIC-IV Version 2.0 Bias Glossary(Beta) 🚀
+# Bias Glossary MIMIC-IV (Beta) 🚀
 
 ## MIMIC-IV Glossary Examples
 
