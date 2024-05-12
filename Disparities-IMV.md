@@ -1,4 +1,4 @@
-# Draft of the First Version for MIMIC-IV Version 2.0 🚀
+# Bias Glossary MIMIC-IV Version 2.0 (Beta) 🚀
 
 ### Title: Racial disparities in Invasive Ventilation
 
