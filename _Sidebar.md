@@ -18,12 +18,13 @@
 ### How to Update the MIMIC-IV Bias Glossary 👩‍💻
 * [Add a New Example of Bias to the MIMIC-IV Bias Glossary](https://github.com/MIT-LCP/the-bias-glossary/wiki/Add-a-New-Example-of-Bias-to-the-MIMIC-IV-Bias-Glossary)
 
+<!-- - 
 ***
 
 ### References
 * [All Papers](https://github.com/MIT-LCP/the-bias-glossary/wiki/References)
 
-  <!-- - [Analysis of Discrepancies Between Pulse Oximetry and Arterial Oxygen Saturation Measurements by Race and Ethnicity and Association With Organ Dysfunction and Mortality](https://pubmed.ncbi.nlm.nih.gov/34730820/)
+  [Analysis of Discrepancies Between Pulse Oximetry and Arterial Oxygen Saturation Measurements by Race and Ethnicity and Association With Organ Dysfunction and Mortality](https://pubmed.ncbi.nlm.nih.gov/34730820/)
 
   - [Variation in monitoring: Glucose measurement in the ICU as a case study to preempt spurious correlations](https://www.sciencedirect.com/science/article/abs/pii/S1532046424000613?dgcid=coauthor)
 
