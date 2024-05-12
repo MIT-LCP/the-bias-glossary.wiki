@@ -1,4 +1,4 @@
-# Bias Glossary MIMIC-IV Version 2.0 (Beta) 🚀
+# Bias Glossary MIMIC-IV (Beta) 🚀
 
 ### Title: Variations in Glucose Monitoring Frequency
 
