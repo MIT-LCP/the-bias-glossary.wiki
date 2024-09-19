@@ -1,22 +1,22 @@
 
-### The Bias Glossary Project 🚀
-- [What Is The Bias Glossary?](https://github.com/MIT-LCP/the-bias-glossary/wiki/#what)
-- [What Is The Bias Glossary Ultimate Goal?](https://github.com/MIT-LCP/the-bias-glossary/wiki/#purpose)
-- [What Problem Does The Bias Glossary Solve?](https://github.com/MIT-LCP/the-bias-glossary/wiki/#problem)
-- [What Design Principles Underlie The Bias Glossary](https://github.com/MIT-LCP/the-bias-glossary/wiki/#principles)
-- [How Does The Bias Glossary Accomplish Its Goals?](https://github.com/MIT-LCP/the-bias-glossary/wiki/#how)
-- [The Bias Glossary Initial Categories](https://github.com/MIT-LCP/the-bias-glossary/wiki/#categories)
+### The Data Artifacts Glossary Project 🚀
+- [What Is The Data Artifacts Glossary?](https://github.com/MIT-LCP/the-bias-glossary/wiki/#what)
+- [What Is The Data Artifacts Glossary Ultimate Goal?](https://github.com/MIT-LCP/the-bias-glossary/wiki/#purpose)
+- [What Problem Does The Data Artifacts Glossary Solve?](https://github.com/MIT-LCP/the-bias-glossary/wiki/#problem)
+- [What Design Principles Underlie The Data Artifacts Glossary](https://github.com/MIT-LCP/the-bias-glossary/wiki/#principles)
+- [How Does The Data Artifacts Glossary Accomplish Its Goals?](https://github.com/MIT-LCP/the-bias-glossary/wiki/#how)
+- [The Data Artifacts Glossary Initial Categories](https://github.com/MIT-LCP/the-bias-glossary/wiki/#categories)
 
 ***
 
-### Bias Glossary for the MIMIC-IV Dataset 
-* [[MIMIC-IV Version 2.0] Bias Glossary](https://github.com/MIT-LCP/the-bias-glossary/wiki/MIMIC-IV-2.0-Bias-Glossary)
-* [Bias Glossary Contribution Guide](https://github.com/MIT-LCP/the-bias-glossary/wiki/Bias-Glossary-Contribution-Guide)
+### Data Artifacts Glossary for the MIMIC-IV Dataset 
+* [[MIMIC-IV Version 2.0] Data Artifacts Glossary](https://github.com/MIT-LCP/the-bias-glossary/wiki/MIMIC-IV-2.0-Bias-Glossary)
+* [Data Artifacts Glossary Contribution Guide](https://github.com/MIT-LCP/the-bias-glossary/wiki/Bias-Glossary-Contribution-Guide)
 
 ***
 
-### How to Update the MIMIC-IV Bias Glossary 👩‍💻
-* [Add a New Example of Bias to the MIMIC-IV Bias Glossary](https://github.com/MIT-LCP/the-bias-glossary/wiki/Add-a-New-Example-of-Bias-to-the-MIMIC-IV-Bias-Glossary)
+### How to Update the MIMIC-IV Data Artifacts Glossary 👩‍💻
+* [Add a New Example of Bias to the MIMIC-IV Data Artifacts Glossary](https://github.com/MIT-LCP/the-bias-glossary/wiki/Add-a-New-Example-of-Bias-to-the-MIMIC-IV-Bias-Glossary)
 
 <!-- - 
 ***
