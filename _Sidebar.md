@@ -10,7 +10,7 @@
 ***
 
 ### Data Artifacts Glossary for the MIMIC-IV Dataset 
-* [[MIMIC-IV Version 2.0] Data Artifacts Glossary](https://github.com/MIT-LCP/the-bias-glossary/wiki/MIMIC-IV-2.0-Data-Artifact-Glossary)
+* [[MIMIC-IV Version 2.0] Data Artifacts Glossary](https://github.com/MIT-LCP/the-bias-glossary/wiki/MIMIC-IV-2.0-Data-Artifacts-Glossary#data-artifacts-glossary-mimic-iv-beta-)
 * [Data Artifacts Glossary Contribution Guide](https://github.com/MIT-LCP/the-bias-glossary/wiki/Bias-Glossary-Contribution-Guide)
 
 ***
