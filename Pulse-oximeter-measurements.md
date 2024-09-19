@@ -1,4 +1,4 @@
-# Bias Glossary MIMIC-IV (Beta) 🚀
+# Data Artifacts Glossary MIMIC-IV (Beta) 🚀
 
 ### Title: Impact of Race in Pulse Oximetry Measurements
 
